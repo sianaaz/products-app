@@ -1,0 +1,10 @@
+.DS_Store
+.env
+*.local
+
+node_modules/
+build/
+coverage/
+
+frontend/backend/
+frontend/.git-local-backup/
